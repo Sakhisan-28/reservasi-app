@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <h1>EVENT REGISTRATION</h1>
+
+      <form id="formReservasi">
+
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" placeholder="Masukkan nama">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Masukkan email">
+
+        <label for="event">Event:</label>
+        <select id="event">
+          <option value="">-- Pilih Event --</option>
+          <option value="JavaScript Workshop">JavaScript Workshop</option>
+          <option value="Web Development">Web Development</option>
+          <option value="UI/UX Design">UI/UX Design</option>
+          <option value="Database Workshop">Database Workshop</option>
+        </select>
+
+        <button type="submit">Daftar Sekarang</button>
+        <button type="reset">Reset</button>
+
+      </form>
+
+      <p>Jumlah Peserta: <span id="jumlahPeserta">0</span></p>
+    </div>
+
+    <div class="card">
+      <h2>DAFTAR PESERTA</h2>
+
+      <div id="daftarPeserta">
+        <!-- Data peserta akan muncul di sini -->
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
